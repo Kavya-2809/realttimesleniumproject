@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testcases>
+<testcase id="1">
+        <description>Valid form submission</description>
+      <!-- Locators -->
+        <locators>
+            <firstnameField locator="name">lastName</firstnameField>
+            <lastnameField locator="name">firstName</lastnameField>
+            <dobField locator="name">dateDOB</dobField>
+        </locators>
+         <!-- Test Data -->
+        <testdata>
+            <firstName>John</firstName>
+            <lastName>Doe</lastName>
+            <dateDob>10-15-2015</dateDob>
+            <practicePhyCB>Ahmed, Tanzeen</practicePhyCB>
+        </testdata>
+        <expectedResult>Form submitted successfully</expectedResult>
+</testcase>
+
+    <testcase id="TC001" priority="High">
+        <title>Verify login with valid credentials</title>
+        <description>User should be able to login with valid username and password</description>
+        <preconditions>User is on the login page</preconditions>
+        <steps>
+            <step number="1">
+                <action>Enter username 'admin'</action>
+                <expected>Username field accepts input</expected>
+            </step>
+            <step number="2">
+                <action>Enter password '1234'</action>
+                <expected>Password field accepts input</expected>
+            </step>
+            <step number="3">
+                <action>Click on 'Login' button</action>
+                <expected>User is navigated to the dashboard</expected>
+            </step>
+        </steps>
+        <postconditions>User is logged in</postconditions>
+        <tags>
+            <tag>Smoke</tag>
+            <tag>Login</tag>
+        </tags>
+    </testcase>
+</testcases>

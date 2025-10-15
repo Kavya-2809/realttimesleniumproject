@@ -1,0 +1,22 @@
+<?xml version = "1.0"?>
+<testcases>
+   <testcase id = "Dem_CP_TC_0001" name= "createPatient" type = "smoke">
+   <description>Create patient with mandatory details</description>
+       <firstname>avinash</firstname>
+       <lastname>kumar</lastname>
+       <dob>10-05-1998</dob>
+       <practicePhysician>aden, smithy - AS</practicePhysician>
+   </testcase> 
+   <testcase id = "Dem_CP_TC_0002" name= "createPatient" type = "smoke">
+   <description>Create patient without mandatory details</description>
+      <firstname>john</firstname>
+      <lastname>cena</lastname>
+      <balance>500</balance>
+   </testcase>
+ <testcase id = "Dem_CP_TC_0003" name= "createPatient" type = "smoke">
+ <description>Create patient with personal tab details</description>
+      <firstname>michel</firstname>
+      <lastname>dsouza</lastname>
+      <balance>1000</balance>
+   </testcase>
+</testcases>
